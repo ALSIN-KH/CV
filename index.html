@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoeurn Sokpheng - Digital Marketing</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles to enhance the design */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .header-bg {
+            background-color: #ff8c42; /* A vibrant orange */
+        }
+        .section-title {
+            color: #ff8c42;
+            border-bottom: 3px solid #ff8c42;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .job-title {
+            color: #334155; /* Slate gray for main titles */
+        }
+        .timeline-dot {
+            position: absolute;
+            left: -8px;
+            top: 5px;
+            width: 16px;
+            height: 16px;
+            background-color: #ff8c42;
+            border: 3px solid #fff;
+            border-radius: 50%;
+            z-index: 10;
+        }
+        .timeline-line {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header Section -->
+    <header class="header-bg shadow-lg">
+        <div class="max-w-4xl mx-auto py-12 px-6 sm:px-8">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
+                PHOEURN SOKPHENG
+            </h1>
+            <p class="text-xl sm:text-2xl font-light text-white mt-2 opacity-90">
+                Digital Marketing Specialist
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto mt-10 p-6 sm:p-8 bg-white rounded-xl shadow-2xl">
+
+        <!-- Contact & Profile Section -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-bold section-title">Contact</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-gray-700">
+                <!-- Phone -->
+                <div class="flex items-center space-x-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                    </svg>
+                    <span>+855 88 366 3931 / +855 90 219 160</span>
+                </div>
+                <!-- Email -->
+                <div class="flex items-center space-x-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                    </svg>
+                    <span>phoeurnsokpheng8@gmail.com</span>
+                </div>
+                <!-- Address -->
+                <div class="flex items-center space-x-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                    </svg>
+                    <span>km6, Russey Keo, Phnom Penh</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience Section (Timeline) -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-bold section-title">Professional Experience</h2>
+            <div class="relative pl-4 sm:pl-6">
+                <!-- Timeline Line -->
+                <div class="timeline-line"></div>
+
+                <!-- Job 1: Administrative Assistant -->
+                <div class="relative mb-8 pl-6">
+                    <div class="timeline-dot"></div>
+                    <div class="flex justify-between items-start">
+                        <h3 class="job-title text-xl font-semibold">Administrative Assistant</h3>
+                        <span class="text-sm font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2024 - 2025</span>
+                    </div>
+                    <p class="text-md font-medium text-gray-600 mb-2">KampongSpeu Institute of Technology</p>
+                    <ul class="list-disc ml-5 text-gray-700 space-y-1">
+                        <li>Managed student exam scores as a dedicated data manager.</li>
+                        <li>Controlled and maintained administrative documents for the institute.</li>
+                    </ul>
+                </div>
+
+                <!-- Job 2: Page Admin / Online Staff (Concurrent roles combined for clarity) -->
+                <div class="relative mb-8 pl-6">
+                    <div class="timeline-dot"></div>
+                    <div class="flex justify-between items-start">
+                        <h3 class="job-title text-xl font-semibold">Page Admin / Online Staff</h3>
+                        <span class="text-sm font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2022 - 2025</span>
+                    </div>
+                    <p class="text-md font-medium text-gray-600 mb-2">Various Online Roles (School Management & Business)</p>
+                    <ul class="list-disc ml-5 text-gray-700 space-y-1">
+                        <li>Managed multiple business pages, overseeing digital operations and content.</li>
+                        <li>Administered the School Management Facebook Page.</li>
+                        <li>Managed page sales and operations for a Steam Account.</li>
+                    </ul>
+                </div>
+
+                <!-- Job 3: Game Map Developer -->
+                <div class="relative pl-6">
+                    <div class="timeline-dot"></div>
+                    <div class="flex justify-between items-start">
+                        <h3 class="job-title text-xl font-semibold">Game Map Developer / Online Staff</h3>
+                        <span class="text-sm font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2023 - 2024</span>
+                    </div>
+                    <p class="text-md font-medium text-gray-600 mb-2">Online Staff</p>
+                    <ul class="list-disc ml-5 text-gray-700 space-y-1">
+                        <li>Created 3D images and integrated them into game environments on large servers.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education & Skills Section (Side-by-Side on Desktop) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Education -->
+            <section class="mb-10 lg:mb-0">
+                <h2 class="text-2xl font-bold section-title">Education</h2>
+                
+                <!-- School 1 -->
+                <div class="mb-6">
+                    <div class="flex justify-between items-start">
+                        <h3 class="job-title text-xl font-semibold">First Year</h3>
+                        <span class="text-sm font-medium text-gray-500">2024 - 2025</span>
+                    </div>
+                    <p class="text-md font-medium text-gray-600">KampongSpeu Institute of Technology</p>
+                </div>
+
+                <!-- School 2 -->
+                <div>
+                    <div class="flex justify-between items-start">
+                        <h3 class="job-title text-xl font-semibold">Bacll</h3>
+                        <span class="text-sm font-medium text-gray-500">2023 - 2024</span>
+                    </div>
+                    <p class="text-md font-medium text-gray-600">HunSen Angsnul High School</p>
+                </div>
+            </section>
+
+            <!-- Skills -->
+            <section>
+                <h2 class="text-2xl font-bold section-title">Key Skills</h2>
+                <div class="flex flex-wrap gap-2">
+                    <!-- Technical Skills -->
+                    <span class="bg-blue-100 text-blue-800 text-sm font-semibold px-3 py-1 rounded-full">Microsoft Word</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-semibold px-3 py-1 rounded-full">Microsoft PowerPoint</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-semibold px-3 py-1 rounded-full">Microsoft Excel</span>
+                    <span class="bg-purple-100 text-purple-800 text-sm font-semibold px-3 py-1 rounded-full">Adobe Photoshop</span>
+                    <span class="bg-purple-100 text-purple-800 text-sm font-semibold px-3 py-1 rounded-full">Adobe Premium</span>
+                    <span class="bg-green-100 text-green-800 text-sm font-semibold px-3 py-1 rounded-full">Visual Studio Code</span>
+                    <!-- Language Skills -->
+                    <span class="bg-gray-200 text-gray-800 text-sm font-semibold px-3 py-1 rounded-full">Khmer (Native)</span>
+                    <span class="bg-gray-200 text-gray-800 text-sm font-semibold px-3 py-1 rounded-full">English (Basic)</span>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Footer / References Section -->
+    <footer class="max-w-4xl mx-auto mt-8 p-6 sm:p-8 text-center text-gray-600 text-sm">
+        <p>References available upon request. Built with a focus on modern web design.</p>
+    </footer>
+
+</body>
+</html>
